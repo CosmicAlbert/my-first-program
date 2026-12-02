@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("my first program")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+240bc5cb729fc58fe7a5bd0b51b2b65015462184")]
 [assembly: System.Reflection.AssemblyProductAttribute("my first program")]
 [assembly: System.Reflection.AssemblyTitleAttribute("my first program")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
