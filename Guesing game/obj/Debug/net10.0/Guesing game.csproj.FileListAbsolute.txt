@@ -1,0 +1,16 @@
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\bin\Debug\net10.0\Guesing game.exe
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\bin\Debug\net10.0\Guesing game.deps.json
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\bin\Debug\net10.0\Guesing game.runtimeconfig.json
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\bin\Debug\net10.0\Guesing game.dll
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\bin\Debug\net10.0\Guesing game.pdb
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\obj\Debug\net10.0\Guesing game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\obj\Debug\net10.0\Guesing game.AssemblyInfoInputs.cache
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\obj\Debug\net10.0\Guesing game.AssemblyInfo.cs
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\obj\Debug\net10.0\Guesing game.csproj.CoreCompileInputs.cache
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\obj\Debug\net10.0\Guesing game.sourcelink.json
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\obj\Debug\net10.0\Guesing game.dll
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\obj\Debug\net10.0\refint\Guesing game.dll
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\obj\Debug\net10.0\Guesing game.pdb
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\obj\Debug\net10.0\Guesing game.genruntimeconfig.cache
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\obj\Debug\net10.0\ref\Guesing game.dll
+C:\Users\Nabot.Albert\source\repos\my first program\Guesing game\obj\Debug\net10.0\Guesing .495756D1.Up2Date

@@ -1,0 +1,16 @@
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\bin\Debug\net10.0\code continuation.exe
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\bin\Debug\net10.0\code continuation.deps.json
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\bin\Debug\net10.0\code continuation.runtimeconfig.json
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\bin\Debug\net10.0\code continuation.dll
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\bin\Debug\net10.0\code continuation.pdb
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\obj\Debug\net10.0\code continuation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\obj\Debug\net10.0\code continuation.AssemblyInfoInputs.cache
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\obj\Debug\net10.0\code continuation.AssemblyInfo.cs
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\obj\Debug\net10.0\code continuation.csproj.CoreCompileInputs.cache
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\obj\Debug\net10.0\code continuation.sourcelink.json
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\obj\Debug\net10.0\code continuation.dll
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\obj\Debug\net10.0\refint\code continuation.dll
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\obj\Debug\net10.0\code continuation.pdb
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\obj\Debug\net10.0\code continuation.genruntimeconfig.cache
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\obj\Debug\net10.0\ref\code continuation.dll
+C:\Users\Nabot.Albert\source\repos\my first program\code continuation\obj\Debug\net10.0\code con.B2440D99.Up2Date

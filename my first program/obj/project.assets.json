@@ -14,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Nabot.Albert\\source\\repos\\my first program\\my first program\\my first program.csproj",
-      "projectName": "my first program",
-      "projectPath": "C:\\Users\\Nabot.Albert\\source\\repos\\my first program\\my first program\\my first program.csproj",
+      "projectUniqueName": "C:\\Users\\Nabot.Albert\\source\\repos\\my first program\\my first program\\RockScissorsPapper.csproj",
+      "projectName": "RockScissorsPapper",
+      "projectPath": "C:\\Users\\Nabot.Albert\\source\\repos\\my first program\\my first program\\RockScissorsPapper.csproj",
       "packagesPath": "C:\\Users\\Nabot.Albert\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\Nabot.Albert\\source\\repos\\my first program\\my first program\\obj\\",
       "projectStyle": "PackageReference",

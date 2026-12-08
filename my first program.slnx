@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="Calculator/Calculator.csproj" Id="fcfd2b16-9320-4aa7-8a12-b7a478a71c65" />
-  <Project Path="my first program/my first program.csproj" />
+  <Project Path="code continuation/code continuation.csproj" Id="db4becbb-ffa3-44ce-8ee2-504fb9ff781f" />
+  <Project Path="Guesing game/Guesing game.csproj" Id="9eaca567-d1f3-42ec-8724-d81538fd024d" />
+  <Project Path="my first program/RockScissorsPapper.csproj" />
 </Solution>

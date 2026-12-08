@@ -1,0 +1,16 @@
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\bin\Debug\net10.0\RockScissorsPapper.exe
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\bin\Debug\net10.0\RockScissorsPapper.deps.json
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\bin\Debug\net10.0\RockScissorsPapper.runtimeconfig.json
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\bin\Debug\net10.0\RockScissorsPapper.dll
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\bin\Debug\net10.0\RockScissorsPapper.pdb
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\obj\Debug\net10.0\RockScissorsPapper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\obj\Debug\net10.0\RockScissorsPapper.AssemblyInfoInputs.cache
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\obj\Debug\net10.0\RockScissorsPapper.AssemblyInfo.cs
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\obj\Debug\net10.0\RockScissorsPapper.csproj.CoreCompileInputs.cache
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\obj\Debug\net10.0\RockScissorsPapper.sourcelink.json
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\obj\Debug\net10.0\RockScissorsPapper.dll
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\obj\Debug\net10.0\refint\RockScissorsPapper.dll
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\obj\Debug\net10.0\RockScissorsPapper.pdb
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\obj\Debug\net10.0\RockScissorsPapper.genruntimeconfig.cache
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\obj\Debug\net10.0\ref\RockScissorsPapper.dll
+C:\Users\Nabot.Albert\source\repos\my first program\my first program\obj\Debug\net10.0\RockScis.A65A301A.Up2Date

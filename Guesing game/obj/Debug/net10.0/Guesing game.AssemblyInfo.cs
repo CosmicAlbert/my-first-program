@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Guesing game")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ae6c03d0e36129fb301e2b0c94380da38cc6f810")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6b45db2973d3c29243e51f1a342395f32dd49da8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Guesing game")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Guesing game")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
